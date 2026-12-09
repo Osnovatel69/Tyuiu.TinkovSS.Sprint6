@@ -14,5 +14,10 @@ namespace Tyuiu.TinkovSS.Sprint6.Task0.V5.Lib
             double res = -1.4 * Math.Pow(x, 3) + 2.3 * Math.Pow(x, 2) + 0.6 * x;
             return Math.Round(res, 3);
         }
+
+        public double[] GetMassFunction(int start, int stop)
+        {
+            throw new NotImplementedException();
+        }
     }
 }
