@@ -44,7 +44,7 @@ namespace Tyuiu.TinkovSS.Sprint6.Task7.V6
                 try
                 {
                     openFilePath = openFileDialog_TinkovSS.FileName;
-                    FillGrid(dataGridViewIn_TinkovSS, ds.LoadMatrix(openFilePath));
+                    FillGrid(dataGridViewOut_TinkovSS, ds.GetMatrix(openFilePath));
                     dataGridViewOut_TinkovSS.Rows.Clear();
                     dataGridViewOut_TinkovSS.Columns.Clear();
                     buttonDone_TinkovSS.Enabled = true;

@@ -4,13 +4,8 @@ namespace Tyuiu.TinkovSS.Sprint6.Task7.V6.Lib
 {
     public class DataService : ISprint6Task7V6
     {
-        public int[,] GetMatrix(string path)
-        {
-            throw new NotImplementedException();
-        }
-
         // Метод интерфейса: загружает матрицу и меняет седьмую строку
-        public int[,] LoadFromDataFile(string path)
+        public int[,] GetMatrix(string path)
         {
             int[,] matrix = LoadMatrix(path);
             int rows = matrix.GetLength(0);
@@ -27,6 +22,11 @@ namespace Tyuiu.TinkovSS.Sprint6.Task7.V6.Lib
                 }
             }
             return matrix;
+        }
+
+        public int[,] LoadFromDataFile(string openFilePath)
+        {
+            throw new NotImplementedException();
         }
 
         // Обычная загрузка без изменений (для dataGridViewIn)
