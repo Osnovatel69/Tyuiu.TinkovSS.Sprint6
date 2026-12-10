@@ -6,11 +6,6 @@ namespace Tyuiu.TinkovSS.Sprint6.Task3.V28.Lib
     {
         public int[,] Calculate(int[,] matrix)
         {
-            throw new NotImplementedException();
-        }
-
-        public int[,] GetMatrix(int[,] matrix)
-        {
             int rows = matrix.GetLength(0);
             int columns = matrix.GetLength(1);
             int[,] res = new int[rows, columns];
