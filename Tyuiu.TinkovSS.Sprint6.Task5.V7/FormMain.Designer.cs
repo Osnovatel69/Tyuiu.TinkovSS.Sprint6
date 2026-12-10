@@ -18,15 +18,12 @@
             labelFile_TinkovSS = new Label();
             dataGridViewResult_TinkovSS = new DataGridView();
             columnValue_TinkovSS = new DataGridViewTextBoxColumn();
-            chartResult_TinkovSS = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            panelChart_TinkovSS = new Panel();
             buttonOpen_TinkovSS = new Button();
             buttonDone_TinkovSS = new Button();
             buttonHelp_TinkovSS = new Button();
             openFileDialog_TinkovSS = new OpenFileDialog();
-            var chartArea = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            var series = new System.Windows.Forms.DataVisualization.Charting.Series();
             ((System.ComponentModel.ISupportInitialize)dataGridViewResult_TinkovSS).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)chartResult_TinkovSS).BeginInit();
             SuspendLayout();
             // 
             // labelFile_TinkovSS
@@ -34,7 +31,7 @@
             labelFile_TinkovSS.AutoSize = true;
             labelFile_TinkovSS.Location = new Point(12, 15);
             labelFile_TinkovSS.Name = "labelFile_TinkovSS";
-            labelFile_TinkovSS.Size = new Size(200, 20);
+            labelFile_TinkovSS.Size = new Size(110, 20);
             labelFile_TinkovSS.Text = "Файл не выбран";
             // 
             // dataGridViewResult_TinkovSS
@@ -60,18 +57,14 @@
             columnValue_TinkovSS.ReadOnly = true;
             columnValue_TinkovSS.Width = 175;
             // 
-            // chartResult_TinkovSS
+            // panelChart_TinkovSS
             // 
-            chartArea.Name = "ChartArea1";
-            chartResult_TinkovSS.ChartAreas.Add(chartArea);
-            chartResult_TinkovSS.Location = new Point(225, 50);
-            chartResult_TinkovSS.Name = "chartResult_TinkovSS";
-            series.ChartArea = "ChartArea1";
-            series.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Column;
-            series.Name = "Значения";
-            chartResult_TinkovSS.Series.Add(series);
-            chartResult_TinkovSS.Size = new Size(480, 330);
-            chartResult_TinkovSS.TabStop = false;
+            panelChart_TinkovSS.BorderStyle = BorderStyle.FixedSingle;
+            panelChart_TinkovSS.Location = new Point(225, 50);
+            panelChart_TinkovSS.Name = "panelChart_TinkovSS";
+            panelChart_TinkovSS.Size = new Size(480, 330);
+            panelChart_TinkovSS.TabStop = false;
+            panelChart_TinkovSS.Paint += panelChart_TinkovSS_Paint;
             // 
             // buttonOpen_TinkovSS
             // 
@@ -111,7 +104,7 @@
             ClientSize = new Size(720, 445);
             Controls.Add(labelFile_TinkovSS);
             Controls.Add(dataGridViewResult_TinkovSS);
-            Controls.Add(chartResult_TinkovSS);
+            Controls.Add(panelChart_TinkovSS);
             Controls.Add(buttonOpen_TinkovSS);
             Controls.Add(buttonDone_TinkovSS);
             Controls.Add(buttonHelp_TinkovSS);
@@ -121,7 +114,6 @@
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Sprint 6 | Task 5 | Вариант 7 | Тиньков С.С.";
             ((System.ComponentModel.ISupportInitialize)dataGridViewResult_TinkovSS).EndInit();
-            ((System.ComponentModel.ISupportInitialize)chartResult_TinkovSS).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -129,7 +121,7 @@
         private Label labelFile_TinkovSS;
         private DataGridView dataGridViewResult_TinkovSS;
         private DataGridViewTextBoxColumn columnValue_TinkovSS;
-        private System.Windows.Forms.DataVisualization.Charting.Chart chartResult_TinkovSS;
+        private Panel panelChart_TinkovSS;
         private Button buttonOpen_TinkovSS;
         private Button buttonDone_TinkovSS;
         private Button buttonHelp_TinkovSS;

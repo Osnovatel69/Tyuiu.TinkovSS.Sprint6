@@ -5,10 +5,12 @@ namespace Tyuiu.TinkovSS.Sprint6.Task5.V7.Lib
 {
     public class DataService : ISprint6Task5V7
     {
+        private static readonly char[] separator = new char[] { ' ', '\n', '\r', '\t', ';' };
+
         public double[] LoadFromDataFile(string path)
         {
             string text = File.ReadAllText(path);
-            string[] parts = text.Split(new char[] { ' ', '\n', '\r', '\t', ';' },
+            string[] parts = text.Split(separator,
                 StringSplitOptions.RemoveEmptyEntries);
 
             List<double> list = new List<double>();
