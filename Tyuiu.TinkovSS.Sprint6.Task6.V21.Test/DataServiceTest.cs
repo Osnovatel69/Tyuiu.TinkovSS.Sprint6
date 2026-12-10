@@ -15,7 +15,7 @@ namespace Tyuiu.TinkovSS.Sprint6.Task6.V21.Test
             DataService ds = new DataService();
             string res = ds.CollectTextFromFile(path);
 
-            string wait = "big green Gold";
+            string wait = "big green";
             Assert.AreEqual(wait, res);
 
             File.Delete(path);

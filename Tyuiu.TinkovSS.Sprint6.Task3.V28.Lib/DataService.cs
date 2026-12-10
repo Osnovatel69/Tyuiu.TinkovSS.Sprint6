@@ -4,6 +4,11 @@ namespace Tyuiu.TinkovSS.Sprint6.Task3.V28.Lib
 {
     public class DataService : ISprint6Task3V28
     {
+        public int[,] Calculate(int[,] matrix)
+        {
+            throw new NotImplementedException();
+        }
+
         public int[,] GetMatrix(int[,] matrix)
         {
             int rows = matrix.GetLength(0);

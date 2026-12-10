@@ -4,7 +4,32 @@ namespace Tyuiu.TinkovSS.Sprint6.Task7.V6.Lib
 {
     public class DataService : ISprint6Task7V6
     {
-        // Загружает матрицу из CSV без изменений (для dataGridViewIn)
+        public int[,] GetMatrix(string path)
+        {
+            throw new NotImplementedException();
+        }
+
+        // Метод интерфейса: загружает матрицу и меняет седьмую строку
+        public int[,] LoadFromDataFile(string path)
+        {
+            int[,] matrix = LoadMatrix(path);
+            int rows = matrix.GetLength(0);
+            int columns = matrix.GetLength(1);
+
+            if (rows >= 7)
+            {
+                for (int j = 0; j < columns; j++)
+                {
+                    if (matrix[6, j] != 6)
+                    {
+                        matrix[6, j] = 0;
+                    }
+                }
+            }
+            return matrix;
+        }
+
+        // Обычная загрузка без изменений (для dataGridViewIn)
         public int[,] LoadMatrix(string path)
         {
             string[] lines = File.ReadAllLines(path)
@@ -22,26 +47,6 @@ namespace Tyuiu.TinkovSS.Sprint6.Task7.V6.Lib
                 for (int j = 0; j < columns; j++)
                 {
                     matrix[i, j] = Convert.ToInt32(parts[j].Trim());
-                }
-            }
-            return matrix;
-        }
-
-        // Загружает матрицу и меняет в 7-й строке числа, не равные 6, на 0
-        public int[,] GetMatrix(string path)
-        {
-            int[,] matrix = LoadMatrix(path);
-            int rows = matrix.GetLength(0);
-            int columns = matrix.GetLength(1);
-
-            if (rows >= 7)
-            {
-                for (int j = 0; j < columns; j++)
-                {
-                    if (matrix[6, j] != 6)
-                    {
-                        matrix[6, j] = 0;
-                    }
                 }
             }
             return matrix;

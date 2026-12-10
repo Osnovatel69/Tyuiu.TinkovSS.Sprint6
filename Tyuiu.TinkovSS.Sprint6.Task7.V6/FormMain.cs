@@ -60,7 +60,7 @@ namespace Tyuiu.TinkovSS.Sprint6.Task7.V6
 
         private void buttonDone_TinkovSS_Click(object sender, EventArgs e)
         {
-            FillGrid(dataGridViewOut_TinkovSS, ds.GetMatrix(openFilePath));
+            FillGrid(dataGridViewOut_TinkovSS, ds.LoadFromDataFile(openFilePath));
             buttonSave_TinkovSS.Enabled = true;
         }
 

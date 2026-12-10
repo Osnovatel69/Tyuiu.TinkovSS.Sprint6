@@ -13,7 +13,7 @@ namespace Tyuiu.TinkovSS.Sprint6.Task6.V21.Lib
             string res = "";
             foreach (string word in words)
             {
-                if (word.ToLower().Contains('g'))
+                if (word.Contains('g'))
                 {
                     res += word + " ";
                 }
